@@ -10,14 +10,15 @@ Fusionner un PDF, convertir un fichier ou envoyer un gros document passe en gén
 
 ## La solution
 
-Six outils open source hébergés sur mon NAS, accessibles de partout pour moi et les personnes que j'invite :
+Cinq outils open source hébergés sur mon NAS, accessibles de partout pour moi et les personnes que j'invite :
 
 - PDF : fusion, découpage, signature, OCR, conversion depuis Word, Excel et PowerPoint ;
 - outils techniques : JSON, Base64, empreintes, QR codes ;
 - images, vidéo, CSV et XML ;
 - partage de fichiers par liens à durée limitée ;
-- notes chiffrées dans le navigateur ;
-- une page d'accueil qui regroupe le tout.
+- notes chiffrées dans le navigateur.
+
+Une page d'accueil regroupe le tout.
 
 La plupart des traitements se font dans le navigateur du visiteur : le fichier ne quitte pas son ordinateur.
 
@@ -29,7 +30,7 @@ flowchart LR
   CF -->|tunnel sortant| CD[cloudflared]
   subgraph NAS [NAS · Docker · aucun port publié]
     CD --> C[Caddy]
-    C --> T[Six outils<br/>réseau interne sans Internet]
+    C --> T[Cinq outils<br/>réseau interne sans Internet]
     R[Runner] -->|docker compose| T
   end
   GH[GitHub Actions<br/>démarrer / arrêter] -.-> R
@@ -40,7 +41,7 @@ Stack : Docker Compose, Caddy, Cloudflare Tunnel et Access, GitHub Actions.
 ## Chiffres
 
 - Zéro port ouvert sur la box ou le NAS : toutes les connexions sont sortantes.
-- Six outils derrière une seule liste d'accès.
+- Cinq outils derrière une seule liste d'accès.
 - Environ 1,3 Go de mémoire pour les outils sur les 8 Go du NAS.
 
 ## Ce que j'ai appris

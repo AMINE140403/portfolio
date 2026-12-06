@@ -2,7 +2,7 @@
 
 ![Page d'accueil d'un des trois sites de la plateforme](../assets/b2b-accueil.png)
 
-**Statut** : en service (préproduction et production) · **Depuis** : octobre 2026 · **Code** : privé (contenu client)
+**Statut** : déployé en préproduction et en production, pas encore ouvert au public · **Depuis** : octobre 2026 · **Code** : privé (contenu client)
 
 ## Le problème
 

@@ -51,3 +51,7 @@ Stack : Unity 6, URP, C#, nouveau système d'entrées, .NET 9 pour l'outil en li
 ## Et après
 
 Phase 1B : moteur thermique décrit physiquement, passage au banc pour produire les cartographies, turbo, module sonore, pièces et kits. Ensuite : un pâté de maisons en ville, la police, les contrats de livraison.
+
+## Crédits
+
+Modèle de la voiture : [« Phoenix 455 '71 – Low poly model »](https://sketchfab.com/3d-models/phoenix-455-71-low-poly-model-955edc733c6d44fabc0ad7c246a15896) par [Daniel Zhabotinsky](https://sketchfab.com/DanielZhabotinsky), sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
