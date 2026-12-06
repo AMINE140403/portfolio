@@ -1,6 +1,6 @@
 # Courier — jeu de conduite à physique de simulation
 
-<!-- capture : ../assets/courier-telemetrie.png -->
+![Courier en jeu, avec l'overlay de télémétrie : vitesse, régime, charge, glissement et température des freins roue par roue](../assets/courier-telemetrie.png)
 
 **Statut** : phase 1 (cœur de conduite) validée le 27 novembre 2026, phase 1B (moteur et son) en cours · **Depuis** : novembre 2026 · **Code** : privé, démo sur demande
 

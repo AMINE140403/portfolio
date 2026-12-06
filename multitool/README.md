@@ -1,6 +1,6 @@
 # Multitool — outils du quotidien auto-hébergés
 
-<!-- capture : ../assets/multitool-accueil.png -->
+![Page d'accueil de Multitool : outils PDF, outils du quotidien et partage de fichiers](../assets/multitool-accueil.png)
 
 **Statut** : en service · **Depuis** : novembre 2026 · **Code** : privé (pilote mon infrastructure)
 

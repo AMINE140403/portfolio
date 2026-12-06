@@ -1,6 +1,6 @@
 # Plateforme multi-sites B2B — trois sociétés, un seul admin
 
-<!-- capture : ../assets/b2b-accueil.png -->
+![Page d'accueil d'un des trois sites de la plateforme](../assets/b2b-accueil.png)
 
 **Statut** : en service (préproduction et production) · **Depuis** : octobre 2026 · **Code** : privé (contenu client)
 

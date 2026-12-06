@@ -1,6 +1,6 @@
 # nas-organizer — trier les fichiers d'un NAS d'après leur contenu
 
-<!-- capture : ../assets/nas-doublons.png -->
+![Page des doublons de nas-organizer : groupes de fichiers identiques et copie suggérée à conserver](../assets/nas-doublons.png)
 
 **Statut** : en service sur mon NAS, en lecture seule · **Depuis** : octobre 2026 · **Code** : privé, démo sur demande
 
