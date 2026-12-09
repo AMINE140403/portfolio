@@ -1,8 +1,8 @@
 # Multitool — outils du quotidien auto-hébergés
 
-![Page d'accueil de Multitool : outils PDF, outils du quotidien et partage de fichiers](../assets/multitool-accueil.png)
+![Page d'accueil de Multitool : outils PDF, outils du quotidien et partage de fichiers, chacun avec son indicateur d'état](../assets/multitool-accueil.png)
 
-**Statut** : en service · **Depuis** : novembre 2026 · **Code** : privé (pilote mon infrastructure)
+**Statut** : configuration terminée et testée sur mon PC, pas encore mise en ligne sur le NAS · **Depuis** : novembre 2026 · **Code** : privé (pilote mon infrastructure)
 
 ## Le problème
 
@@ -10,7 +10,7 @@ Fusionner un PDF, convertir un fichier ou envoyer un gros document passe en gén
 
 ## La solution
 
-Cinq outils open source hébergés sur mon NAS, accessibles de partout pour moi et les personnes que j'invite :
+Cinq outils open source à héberger sur mon NAS, accessibles de partout pour moi et les personnes que j'invite :
 
 - PDF : fusion, découpage, signature, OCR, conversion depuis Word, Excel et PowerPoint ;
 - outils techniques : JSON, Base64, empreintes, QR codes ;
@@ -42,7 +42,7 @@ Stack : Docker Compose, Caddy, Cloudflare Tunnel et Access, GitHub Actions.
 
 - Zéro port ouvert sur la box ou le NAS : toutes les connexions sont sortantes.
 - Cinq outils derrière une seule liste d'accès.
-- Environ 1,3 Go de mémoire pour les outils sur les 8 Go du NAS.
+- Limites de mémoire fixées à environ 1,3 Go pour les outils, sur les 8 Go du NAS.
 
 ## Ce que j'ai appris
 
@@ -52,4 +52,4 @@ Stack : Docker Compose, Caddy, Cloudflare Tunnel et Access, GitHub Actions.
 
 ## Et après
 
-Ajouter des outils au fil des besoins, et migrer vers un nom de domaine que je possède.
+Mise en ligne sur le NAS (tunnel Cloudflare, liste d'accès, runner GitHub), puis ajout d'outils au fil des besoins et migration vers un nom de domaine que je possède.
