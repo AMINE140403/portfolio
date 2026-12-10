@@ -1,8 +1,12 @@
 # Plateforme multi-sites B2B — trois sociétés, un seul admin
 
-![Page d'accueil d'un des trois sites de la plateforme](../assets/b2b-accueil.png)
+| Sahel | SAGES |
+| --- | --- |
+| ![Page d'accueil du site Sahel : maison de négoce, bleu marine et orange](../assets/b2b-accueil.png) | ![Page d'accueil du site SAGES : dattes et huile d'olive, vert et doré, photo de ses emballages](../assets/b2b-sages-accueil.png) |
 
-**Statut** : déployé en préproduction et en production, pas encore ouvert au public · **Depuis** : octobre 2026 · **Code** : privé (contenu client)
+Même code, même admin : chaque société garde son logo, ses couleurs, ses polices et son menu.
+
+**Statut** : en ligne sur un domaine de démonstration (préproduction et production), pas encore lancé publiquement · **Depuis** : octobre 2026 · **Code** : privé (contenu client)
 
 ## Le problème
 
@@ -18,6 +22,8 @@ Une seule application sert les trois sites, chacun avec son identité visuelle, 
 - blog et newsletter avec double confirmation ;
 - contenu en français, anglais et italien ;
 - formulaires protégés par une chaîne de contrôles unique (taille, limitation de débit, pot de miel, validation, anti-robot).
+
+![Fiche produit SAGES : galerie, fiche technique avec code SH, ajout à la demande de devis, saison de récolte et certifications](../assets/b2b-sages-produit.png)
 
 ## Architecture
 
@@ -38,8 +44,8 @@ Stack : Next.js 16, Payload CMS 3, TypeScript, PostgreSQL, Docker, Caddy, GitHub
 ## Chiffres
 
 - Trois sites, trois langues, un seul dépôt et une seule base de données.
-- Dix étapes de spécification livrées par pull requests, déploiement compris.
-- Hébergement sur un NAS derrière un tunnel, avec préproduction, production et sauvegardes.
+- Neuf des onze étapes de la spécification livrées, déploiement compris, en 22 pull requests ; le référencement est volontairement reporté au lancement public.
+- Hébergement sur un NAS derrière un tunnel, avec préproduction, production et sauvegardes ; mise hors ligne ou en ligne de chaque environnement par un workflow GitHub Actions.
 
 ## Ce que j'ai appris
 
@@ -49,4 +55,4 @@ Stack : Next.js 16, Payload CMS 3, TypeScript, PostgreSQL, Docker, Caddy, GitHub
 
 ## Et après
 
-Référencement et redirections depuis les anciens sites, passe de contenu avec le client, ouverture publique.
+Passe de contenu avec le client (les textes d'Alyssa manquent encore), puis référencement, redirections depuis les anciens sites, passage aux vrais noms de domaine et ouverture publique.

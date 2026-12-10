@@ -2,7 +2,7 @@
 
 ![Page des doublons de nas-organizer : groupes de fichiers identiques et copie suggérée à conserver](../assets/nas-doublons.png)
 
-**Statut** : en service sur mon NAS, en lecture seule · **Depuis** : octobre 2026 · **Code** : privé, démo sur demande
+**Statut** : en service sur mon NAS, en lecture seule ; tri par un modèle local en conception · **Depuis** : octobre 2026 · **Code** : privé, démo sur demande
 
 ## Le problème
 
@@ -19,6 +19,12 @@ Une application web livrée en image Docker (processeurs amd64 et arm64) qui ide
 - **expéditeurs** : les entreprises repérées dans les courriers (domaines, numéros SIREN/SIRET vérifiés), à confirmer une fois pour qu'elles apparaissent dans les nouveaux noms.
 
 L'application ne déplace, ne renomme et ne supprime encore rien : elle montre d'abord ce qu'elle ferait.
+
+![Page de prévisualisation du tri : fichiers à déplacer, à mettre de côté ou en doublon, regroupés par dossier de destination et par règle](../assets/nas-apercu-tri.png)
+
+### Changement de cap : un modèle local décide du rangement
+
+Le premier aperçu sur mon NAS a montré les limites des règles par mots-clés : un contrat ou un billet de train qui mentionne « facture » finit rangé comme une facture. Le rangement sera donc décidé par un modèle de langage qui tourne en local (Ollama, sur mon Mac) : l'application lui envoie un résumé de chaque dossier, il répond à partir d'une liste fixe de dossiers de premier niveau (laisser, déplacer en entier, répartir), et la page de prévisualisation montre son plan pour approbation. Aucun fichier ne quitte la maison. La conception et les prompts sont écrits ; le code est la prochaine étape.
 
 ## Architecture
 
@@ -41,7 +47,8 @@ Stack : Go, SQLite, Poppler pour le texte des PDF, Docker Buildx, GitHub Actions
 ## Chiffres
 
 - Doublons détectés en trois passes : même taille, puis 64 premiers Ko, puis SHA-256 complet.
-- Dix jalons planifiés, cinq livrés par pull requests relues une à une.
+- Premier scan du NAS réel : 374 664 fichiers indexés.
+- Cinq jalons livrés (scanner, doublons, contenu, prévisualisation du tri, expéditeurs), chacun par pull request relue ; six autres planifiés.
 - Filtrage du bruit sur les expéditeurs : de 266 à 127 candidats sur une copie de l'index réel.
 
 ## Ce que j'ai appris
@@ -52,4 +59,4 @@ Stack : Go, SQLite, Poppler pour le texte des PDF, Docker Buildx, GitHub Actions
 
 ## Et après
 
-Tri réel (copie, vérification de l'empreinte, puis suppression), journal des déplacements avec annulation, suppression des doublons sur approbation, OCR des documents scannés.
+Le plan rédigé par le modèle local, puis le tri réel du plan approuvé (copie, vérification de l'empreinte, puis suppression), journal des déplacements avec annulation, suppression des doublons sur approbation, OCR des documents scannés.
